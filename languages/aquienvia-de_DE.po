@@ -1,0 +1,668 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de_DE\n"
+
+msgid "AquiEnvia necesita WooCommerce activo."
+msgstr "AquiEnvia braucht ein aktives WooCommerce."
+
+msgid "Ajustes"
+msgstr "Einstellungen"
+
+msgid "AquiEnvia: pega el token de tu cuenta para empezar a enviar."
+msgstr "AquiEnvia: Füge den Token deines Kontos ein, um mit dem Versand zu beginnen."
+
+msgid "Configurar"
+msgstr "Konfigurieren"
+
+msgid "Envíos"
+msgstr "Sendungen"
+
+msgid "Modo de pruebas: los envíos no son reales y no se cobran."
+msgstr "Testmodus: Die Sendungen sind nicht echt und werden nicht berechnet."
+
+msgid "El token no tiene la forma de un token de AquiEnvia (ae_live_… o ae_test_…). Cópialo entero de Mi cuenta > API."
+msgstr "Der Token sieht nicht wie ein AquiEnvia-Token aus (ae_live_… oder ae_test_…). Kopiere ihn vollständig aus Mein Konto > API."
+
+msgid "La dirección de la API tiene que ser de AquiEnvia (https://www.aquienvia.com/v1/). Déjala vacía para usar la de siempre."
+msgstr "Die API-Adresse muss die von AquiEnvia sein (https://www.aquienvia.com/v1/). Lass sie leer, um die übliche zu verwenden."
+
+msgid "El correo del remitente no es válido."
+msgstr "Die E-Mail des Absenders ist ungültig."
+
+msgid "El paquete por defecto necesita peso y medidas mayores que 0."
+msgstr "Das Standardpaket braucht Gewicht und Maße größer als 0."
+
+msgid "Una regla «Este servicio» no tiene servicio elegido."
+msgstr "Eine Regel „Dieser Service“ hat keinen Service ausgewählt."
+
+msgid "El estado que crea el envío automático y el estado que se pone al crearlo tienen que ser distintos."
+msgstr "Der Status, der die automatische Sendung erstellt, und der Status, der beim Erstellen gesetzt wird, müssen verschieden sein."
+
+msgid "Tu cuenta de AquiEnvia ya manda los avisos a %s. Marca la casilla para cambiarlo a esta tienda (esa dirección dejará de recibirlos)."
+msgstr "Dein AquiEnvia-Konto schickt die Benachrichtigungen bereits an %s. Kreuze das Kästchen an, um auf diesen Shop umzustellen (diese Adresse erhält sie dann nicht mehr)."
+
+msgid "Hecho: AquiEnvia avisará a esta tienda cada vez que cambie el estado de un envío."
+msgstr "Erledigt: AquiEnvia benachrichtigt diesen Shop bei jeder Statusänderung einer Sendung."
+
+msgid "Configuración guardada."
+msgstr "Einstellungen gespeichert."
+
+msgid "Token de la tarea cambiado: actualiza la tarea programada de tu servidor con el nuevo."
+msgstr "Aufgaben-Token geändert: Aktualisiere die geplante Aufgabe auf deinem Server mit dem neuen."
+
+msgid "Todas las zonas"
+msgstr "Alle Zonen"
+
+msgid "sin límite"
+msgstr "unbegrenzt"
+
+msgid "El más barato"
+msgstr "Die günstigste"
+
+msgid "El más rápido"
+msgstr "Die schnellste"
+
+msgid "Este servicio"
+msgstr "Dieser Service"
+
+msgid "Elegir a mano"
+msgstr "Von Hand wählen"
+
+msgid "Quitar"
+msgstr "Entfernen"
+
+msgid "Manual del módulo, paso a paso"
+msgstr "Anleitung zum Modul, Schritt für Schritt"
+
+msgid "Conexión con AquiEnvia"
+msgstr "Verbindung mit AquiEnvia"
+
+msgid "Conexión correcta."
+msgstr "Verbindung in Ordnung."
+
+msgid "Modo de pruebas: no se crean etiquetas reales ni se cobra."
+msgstr "Testmodus: Es werden keine echten Etiketten erstellt und nichts berechnet."
+
+msgid "Saldo disponible:"
+msgstr "Verfügbares Guthaben:"
+
+msgid "reserva"
+msgstr "Reserve"
+
+msgid "Recarga automática encendida."
+msgstr "Automatische Aufladung eingeschaltet."
+
+msgid "Recarga automática apagada: si te quedas sin saldo, los envíos automáticos se pararán."
+msgstr "Automatische Aufladung ausgeschaltet: Wenn dein Guthaben aufgebraucht ist, stoppen die automatischen Sendungen."
+
+msgid "Ir al monedero"
+msgstr "Zum Guthaben"
+
+msgid "Sin conexión:"
+msgstr "Keine Verbindung:"
+
+msgid "Pega el token de tu cuenta de AquiEnvia. Lo generas en aquienvia.com, en Mi cuenta > API. Con el token de pruebas (empieza por ae_test_) puedes probarlo todo sin crear etiquetas reales ni pagar."
+msgstr "Füge den Token deines AquiEnvia-Kontos ein. Du erstellst ihn auf aquienvia.com unter Mein Konto > API. Mit dem Test-Token (beginnt mit ae_test_) kannst du alles ausprobieren, ohne echte Etiketten zu erstellen oder zu bezahlen."
+
+msgid "Token"
+msgstr "Token"
+
+msgid "Guardado (termina en %s). Déjalo vacío para conservarlo o pega otro para cambiarlo."
+msgstr "Gespeichert (endet auf %s). Lass das Feld leer, um ihn zu behalten, oder füge einen anderen ein, um ihn zu ändern."
+
+msgid "Guardado: déjalo vacío para conservarlo"
+msgstr "Gespeichert: leer lassen, um ihn zu behalten"
+
+msgid "Dirección de la API"
+msgstr "API-Adresse"
+
+msgid "Déjala vacía. Solo se cambia para hacer pruebas con AquiEnvia."
+msgstr "Leer lassen. Wird nur für Tests mit AquiEnvia geändert."
+
+msgid "Remitente (desde dónde se recogen los paquetes)"
+msgstr "Absender (wo die Pakete abgeholt werden)"
+
+msgid "Nombre de contacto"
+msgstr "Ansprechpartner"
+
+msgid "Empresa"
+msgstr "Firma"
+
+msgid "Dirección"
+msgstr "Adresse"
+
+msgid "Dirección (2)"
+msgstr "Adresse (2)"
+
+msgid "Código postal"
+msgstr "Postleitzahl"
+
+msgid "Población"
+msgstr "Ort"
+
+msgid "Teléfono"
+msgstr "Telefon"
+
+msgid "Correo"
+msgstr "E-Mail"
+
+msgid "País"
+msgstr "Land"
+
+msgid "Contenido de los paquetes"
+msgstr "Paketinhalt"
+
+msgid "Por ejemplo «Ropa» o «Libros». Vacío: el nombre del primer producto del pedido."
+msgstr "Zum Beispiel „Kleidung“ oder „Bücher“. Leer: der Name des ersten Produkts der Bestellung."
+
+msgid "Paquete"
+msgstr "Paket"
+
+msgid "Paquete por defecto"
+msgstr "Standardpaket"
+
+msgid "El peso del pedido es la suma del de sus productos. Si no tienen peso, se usa este. Las medidas son las de este paquete, salvo lo de abajo."
+msgstr "Das Gewicht der Bestellung ist die Summe der Gewichte ihrer Produkte. Haben sie kein Gewicht, wird dieses verwendet. Die Maße sind die dieses Pakets, außer mit der Option darunter."
+
+msgid "Medidas del producto"
+msgstr "Produktmaße"
+
+msgid "Si el pedido es de un solo producto con medidas, usar las suyas"
+msgstr "Hat die Bestellung nur ein Produkt mit Maßen, dessen Maße verwenden"
+
+msgid "Recogida"
+msgstr "Abholung"
+
+msgid "Cualquiera: que pasen a recogerlo o llevarlo yo a una oficina"
+msgstr "Beides: abholen lassen oder selbst zur Filiale bringen"
+
+msgid "Que pasen a recogerlo"
+msgstr "Abholen lassen"
+
+msgid "Lo llevo yo a una oficina o punto"
+msgstr "Ich bringe es selbst zur Filiale oder Abholstelle"
+
+msgid "Para las reglas y los envíos automáticos. En el pedido se ven siempre todas las opciones."
+msgstr "Für die Regeln und automatischen Sendungen. In der Bestellung siehst du immer alle Optionen."
+
+msgid "Reglas: qué envío se elige solo"
+msgstr "Regeln: welche Sendung automatisch gewählt wird"
+
+msgid "Para los envíos automáticos y en lote, y la opción marcada en el pedido. Gana la primera regla que encaja con la zona del pedido (las zonas de tu tienda) y su peso. Los pedidos con entrega en punto van siempre con el transportista del punto."
+msgstr "Für automatische Sendungen und Sammelversand sowie die markierte Option in der Bestellung. Es gilt die erste Regel, die zur Zone der Bestellung (die Zonen deines Shops) und zu ihrem Gewicht passt. Bestellungen mit Lieferung an Abholstellen gehen immer mit dem Versanddienstleister der Abholstelle."
+
+msgid "Zona"
+msgstr "Zone"
+
+msgid "Hasta (kg)"
+msgstr "Bis (kg)"
+
+msgid "Envío"
+msgstr "Sendung"
+
+msgid "Servicio"
+msgstr "Service"
+
+msgid "Añadir regla"
+msgstr "Regel hinzufügen"
+
+msgid "Para elegir un servicio concreto, guarda antes el token y el código postal del remitente: la lista sale de AquiEnvia."
+msgstr "Um einen bestimmten Service zu wählen, speichere zuerst den Token und die Postleitzahl des Absenders: Die Liste kommt von AquiEnvia."
+
+msgid "Si ninguna regla encaja"
+msgstr "Wenn keine Regel passt"
+
+msgid "Marcar el pedido para elegir a mano"
+msgstr "Bestellung zur Auswahl von Hand markieren"
+
+msgid "Envío automático y estados"
+msgstr "Automatische Sendung und Status"
+
+msgid "— Nunca —"
+msgstr "— Nie —"
+
+msgid "Crear el envío al pasar a"
+msgstr "Sendung erstellen beim Wechsel zu"
+
+msgid "Cuando un pedido pase a este estado, se crea su envío con la regla, con la etiqueta y el seguimiento. Si no se puede (regla, saldo, punto), el pedido queda marcado."
+msgstr "Wenn eine Bestellung diesen Status erhält, wird ihre Sendung mit der Regel erstellt, mit Etikett und Sendungsverfolgung. Geht das nicht (Regel, Guthaben, Abholstelle), wird die Bestellung markiert."
+
+msgid "Al crear el envío, pasar a"
+msgstr "Nach dem Erstellen der Sendung wechseln zu"
+
+msgid "Opcional. Por ejemplo «Completado»: WooCommerce manda al cliente el correo, que lleva el seguimiento."
+msgstr "Optional. Zum Beispiel „Fertiggestellt“: WooCommerce schickt dem Kunden die E-Mail, die die Sendungsverfolgung enthält."
+
+msgid "Al entregarse, pasar a"
+msgstr "Nach der Zustellung wechseln zu"
+
+msgid "Opcional. Lo pone la tarea de seguimiento cuando el transportista lo da por entregado."
+msgstr "Optional. Setzt die Verfolgungsaufgabe, wenn der Versanddienstleister das Paket als zugestellt meldet."
+
+msgid "Etiquetas en lote"
+msgstr "Sammel-Etiketten"
+
+msgid "A4: cuatro etiquetas por hoja"
+msgstr "A4: vier Etiketten pro Blatt"
+
+msgid "10 × 15 cm: una por página (impresora de etiquetas)"
+msgstr "10 × 15 cm: eines pro Seite (Etikettendrucker)"
+
+msgid "Entrega en punto en el pago"
+msgstr "Lieferung an Abholstellen im Checkout"
+
+msgid "Añade los métodos «Correos: recogida en oficina o CityPaq», «GLS ParcelShop: recogida en tienda» y «UPS Access Point: recogida en punto» a tus zonas en %s. Salen en el pago con el precio de AquiEnvia (sin IVA, más el impuesto si el método está sujeto a impuestos) y el comprador elige el punto en una lista y en un mapa."
+msgstr "Füge die Methoden „Correos: Abholung in der Postfiliale oder CityPaq“, „GLS ParcelShop: Abholung im Paketshop“ und „UPS Access Point: Abholung an der Abholstelle“ unter %s zu deinen Zonen hinzu. Sie erscheinen im Checkout mit dem Preis von AquiEnvia (ohne MwSt., plus Steuer, wenn die Methode steuerpflichtig ist), und der Käufer wählt die Abholstelle in einer Liste und auf einer Karte."
+
+msgid "WooCommerce > Ajustes > Envío"
+msgstr "WooCommerce > Einstellungen > Versand"
+
+msgid "Mapa"
+msgstr "Karte"
+
+msgid "Enseñar los puntos también en un mapa (OpenStreetMap)"
+msgstr "Abholstellen auch auf einer Karte anzeigen (OpenStreetMap)"
+
+msgid "Guardar"
+msgstr "Speichern"
+
+msgid "Seguimiento de los envíos"
+msgstr "Sendungsverfolgung"
+
+msgid "El estado de cada envío se consulta al abrir el pedido y con una tarea cada 15 minutos, que hace WordPress solo. Si tu servidor tiene cron, puedes llamarla también así, con el token en la cabecera X-AquiEnvia-Token:"
+msgstr "Der Status jeder Sendung wird beim Öffnen der Bestellung und durch eine Aufgabe alle 15 Minuten abgefragt, die WordPress von selbst ausführt. Hat dein Server Cron, kannst du sie auch so aufrufen, mit dem Token im Header X-AquiEnvia-Token:"
+
+msgid "La tarea que tengas programada dejará de funcionar hasta que le pongas el token nuevo. ¿Seguir?"
+msgstr "Deine geplante Aufgabe funktioniert erst wieder, wenn du ihr den neuen Token gibst. Fortfahren?"
+
+msgid "Cambiar el token de la tarea"
+msgstr "Aufgaben-Token ändern"
+
+msgid "Además, AquiEnvia puede avisar a la tienda en el momento en que cambia el estado de un envío (recogido, en reparto, entregado, incidencia). Tu cuenta tiene una sola dirección para estos avisos."
+msgstr "Außerdem kann AquiEnvia den Shop benachrichtigen, sobald sich der Status einer Sendung ändert (abgeholt, in Zustellung, zugestellt, Problem). Dein Konto hat nur eine Adresse für diese Benachrichtigungen."
+
+msgid "Guarda antes el token."
+msgstr "Speichere zuerst den Token."
+
+msgid "Activados: AquiEnvia avisa a esta tienda."
+msgstr "Eingeschaltet: AquiEnvia benachrichtigt diesen Shop."
+
+msgid "Ahora tu cuenta manda los avisos a:"
+msgstr "Dein Konto schickt die Benachrichtigungen derzeit an:"
+
+msgid "Cambiarlo a esta tienda (esa dirección dejará de recibirlos)"
+msgstr "Auf diesen Shop umstellen (diese Adresse erhält sie dann nicht mehr)"
+
+msgid "Recibir los avisos en esta tienda"
+msgstr "Benachrichtigungen in diesem Shop empfangen"
+
+msgid "Para crear envíos, configura antes el módulo (token y remitente)."
+msgstr "Um Sendungen zu erstellen, richte zuerst das Modul ein (Token und Absender)."
+
+msgid "Marca los pedidos que quieres enviar."
+msgstr "Kreuze die Bestellungen an, die du versenden willst."
+
+msgid "%1$d de %2$d envíos creados. Las etiquetas tardan unos segundos: después márcalas abajo y bájalas en un PDF."
+msgstr "%1$d von %2$d Sendungen erstellt. Die Etiketten dauern ein paar Sekunden: Kreuze sie dann unten an und lade sie als ein PDF herunter."
+
+msgid "Estados actualizados: %d envíos consultados."
+msgstr "Status aktualisiert: %d Sendungen abgefragt."
+
+msgid "Resultado"
+msgstr "Ergebnis"
+
+msgid "Pedidos para enviar"
+msgstr "Zu versendende Bestellungen"
+
+msgid "Pedidos de los últimos 60 días en el estado"
+msgstr "Bestellungen der letzten 60 Tage im Status"
+
+msgid "y sin envío de AquiEnvia. Cada uno se crea con su regla (o con el punto que eligió el comprador). Los que no se pueden quedan marcados con el motivo."
+msgstr "und ohne AquiEnvia-Sendung. Jede wird mit ihrer Regel erstellt (oder mit der vom Käufer gewählten Abholstelle). Die nicht möglichen werden mit dem Grund markiert."
+
+msgid "Pedido"
+msgstr "Bestellung"
+
+msgid "Fecha"
+msgstr "Datum"
+
+msgid "Cliente"
+msgstr "Kunde"
+
+msgid "Destino"
+msgstr "Ziel"
+
+msgid "Método de envío"
+msgstr "Versandart"
+
+msgid "Aviso"
+msgstr "Hinweis"
+
+msgid "Se crearán y se pagarán con tu monedero los envíos de los pedidos marcados. ¿Seguir?"
+msgstr "Die Sendungen der markierten Bestellungen werden erstellt und mit deinem Guthaben bezahlt. Fortfahren?"
+
+msgid "Crear los envíos de los marcados"
+msgstr "Sendungen für die markierten erstellen"
+
+msgid "No hay pedidos en ese estado sin envío."
+msgstr "Keine Bestellungen in diesem Status ohne Sendung."
+
+msgid "Pedidos marcados para mirar a mano"
+msgstr "Zur Prüfung von Hand markierte Bestellungen"
+
+msgid "Motivo"
+msgstr "Grund"
+
+msgid "Abrir"
+msgstr "Öffnen"
+
+msgid "Envíos de los últimos 30 días"
+msgstr "Sendungen der letzten 30 Tage"
+
+msgid "Transportista"
+msgstr "Versanddienstleister"
+
+msgid "Estado"
+msgstr "Status"
+
+msgid "Seguimiento"
+msgstr "Sendungsverfolgung"
+
+msgid "Precio"
+msgstr "Preis"
+
+msgid "prueba"
+msgstr "Test"
+
+msgid "Bajar las etiquetas de los marcados en un PDF"
+msgstr "Etiketten der markierten als ein PDF herunterladen"
+
+msgid "Como mucho %d por PDF. Los que aún no tienen etiqueta no van, y el nombre del fichero dice cuántos faltan."
+msgstr "Höchstens %d pro PDF. Sendungen ohne Etikett bleiben draußen, und der Dateiname sagt, wie viele fehlen."
+
+msgid "Todavía no hay envíos."
+msgstr "Noch keine Sendungen."
+
+msgid "Actualizar ahora el estado de los envíos"
+msgstr "Status der Sendungen jetzt aktualisieren"
+
+msgid "Modo de pruebas"
+msgstr "Testmodus"
+
+msgid "Necesita que lo mires:"
+msgstr "Bitte prüfen:"
+
+msgid "Quitar el aviso"
+msgstr "Hinweis entfernen"
+
+msgid "Punto elegido por el comprador:"
+msgstr "Vom Käufer gewählte Abholstelle:"
+
+msgid "entrega en punto"
+msgstr "Lieferung an Abholstelle"
+
+msgid "con IVA"
+msgstr "mit MwSt."
+
+msgid "sin IVA"
+msgstr "ohne MwSt."
+
+msgid "Etiqueta"
+msgstr "Etikett"
+
+msgid "Código QR"
+msgstr "QR-Code"
+
+msgid "Factura"
+msgstr "Rechnung"
+
+msgid "Actualizar estado"
+msgstr "Status aktualisieren"
+
+msgid "Cancelar envío"
+msgstr "Sendung stornieren"
+
+msgid "La etiqueta tarda unos segundos: pulsa «Actualizar estado»."
+msgstr "Das Etikett dauert ein paar Sekunden: Klicke auf „Status aktualisieren“."
+
+msgid "Ver opciones de envío"
+msgstr "Versandoptionen anzeigen"
+
+msgid "Envíos anteriores de este pedido"
+msgstr "Frühere Sendungen dieser Bestellung"
+
+msgid "Consultando AquiEnvia…"
+msgstr "AquiEnvia wird abgefragt …"
+
+msgid "Volver a calcular"
+msgstr "Neu berechnen"
+
+msgid "Transportista y servicio"
+msgstr "Versanddienstleister und Service"
+
+msgid "Entrega"
+msgstr "Zustellung"
+
+msgid "Plazo"
+msgstr "Laufzeit"
+
+msgid "Recogida / entrega"
+msgstr "Abholung / Zustellung"
+
+msgid "En domicilio"
+msgstr "An die Adresse"
+
+msgid "Lo llevas a una oficina"
+msgstr "Du bringst es zur Filiale"
+
+msgid "En un punto"
+msgstr "An eine Abholstelle"
+
+msgid "La de tu regla"
+msgstr "Die deiner Regel"
+
+msgid "Peso (kg)"
+msgstr "Gewicht (kg)"
+
+msgid "Medidas (cm)"
+msgstr "Maße (cm)"
+
+msgid "Contenido"
+msgstr "Inhalt"
+
+msgid "Punto de entrega"
+msgstr "Abholstelle"
+
+msgid "Ver puntos"
+msgstr "Abholstellen anzeigen"
+
+msgid "No hay puntos cerca de ese código postal."
+msgstr "Keine Abholstellen in der Nähe dieser Postleitzahl."
+
+msgid "Código postal de los puntos"
+msgstr "Postleitzahl der Abholstellen"
+
+msgid "Crear envío"
+msgstr "Sendung erstellen"
+
+msgid "Creando el envío…"
+msgstr "Sendung wird erstellt …"
+
+msgid "Elige una opción de envío."
+msgstr "Wähle eine Versandoption."
+
+msgid "Elige el punto de entrega."
+msgstr "Wähle die Abholstelle."
+
+msgid "¿Cancelar este envío? Se anula la etiqueta y el importe vuelve a tu monedero."
+msgstr "Diese Sendung stornieren? Das Etikett wird storniert und der Betrag geht zurück auf dein Guthaben."
+
+msgid "No se ha podido hacer:"
+msgstr "Das hat nicht geklappt:"
+
+msgid "km"
+msgstr "km"
+
+msgid "No tienes permiso."
+msgstr "Du hast keine Berechtigung."
+
+msgid "No existe ese pedido."
+msgstr "Diese Bestellung gibt es nicht."
+
+msgid "Ese transportista no tiene entrega en punto en AquiEnvia."
+msgstr "Dieser Versanddienstleister bietet bei AquiEnvia keine Lieferung an Abholstellen an."
+
+msgid "El pedido no tiene ningún envío vivo."
+msgstr "Die Bestellung hat keine aktive Sendung."
+
+msgid "AquiEnvia no contesta ahora. Inténtalo de nuevo en unos minutos."
+msgstr "AquiEnvia antwortet gerade nicht. Versuche es in ein paar Minuten noch einmal."
+
+msgid "No existe ese envío."
+msgstr "Diese Sendung gibt es nicht."
+
+msgid "Marca los envíos de los que quieres las etiquetas."
+msgstr "Kreuze die Sendungen an, deren Etiketten du möchtest."
+
+msgid "Como mucho %d envíos en cada PDF: márcalos en varias veces."
+msgstr "Höchstens %d Sendungen pro PDF: Kreuze sie in mehreren Durchgängen an."
+
+msgid "Falta el token de AquiEnvia en la configuración del módulo."
+msgstr "In den Moduleinstellungen fehlt der AquiEnvia-Token."
+
+msgid "No hemos podido hablar con AquiEnvia (%s). Inténtalo de nuevo en unos minutos."
+msgstr "AquiEnvia ist nicht erreichbar (%s). Versuche es in ein paar Minuten noch einmal."
+
+msgid "AquiEnvia ha contestado algo que no esperábamos (HTTP %d). Inténtalo de nuevo en unos minutos."
+msgstr "AquiEnvia hat etwas Unerwartetes geantwortet (HTTP %d). Versuche es in ein paar Minuten noch einmal."
+
+msgid "AquiEnvia no tiene ahora entrega en punto de %s para este envío."
+msgstr "AquiEnvia bietet für diese Sendung derzeit keine Lieferung an Abholstellen von %s an."
+
+msgid "No hay ofertas de entrega a domicilio para este envío con la recogida configurada."
+msgstr "Für diese Sendung gibt es mit der eingestellten Abholung keine Angebote für die Lieferung an die Adresse."
+
+msgid "La regla de esta zona dice que el envío se elige a mano."
+msgstr "Die Regel dieser Zone sagt, dass die Sendung von Hand gewählt wird."
+
+msgid "La regla pide «%s» y AquiEnvia no lo ofrece para este envío (destino, peso o medidas)."
+msgstr "Die Regel verlangt „%s“, aber AquiEnvia bietet das für diese Sendung nicht an (Ziel, Gewicht oder Maße)."
+
+msgid "Este pedido ya tiene un envío de AquiEnvia. Cancélalo antes si quieres crear otro."
+msgstr "Diese Bestellung hat schon eine AquiEnvia-Sendung. Storniere sie zuerst, wenn du eine neue erstellen willst."
+
+msgid "Elige el envío a mano en el pedido."
+msgstr "Wähle die Sendung in der Bestellung von Hand."
+
+msgid "El pedido va a un punto de entrega pero no tiene punto elegido. Elige uno en el pedido antes de crear el envío."
+msgstr "Die Bestellung geht an eine Abholstelle, hat aber keine gewählt. Wähle in der Bestellung eine aus, bevor du die Sendung erstellst."
+
+msgid "AquiEnvia: envío %1$s creado (%2$s)."
+msgstr "AquiEnvia: Sendung %1$s erstellt (%2$s)."
+
+msgid "Envío creado: %s."
+msgstr "Sendung erstellt: %s."
+
+msgid "AquiEnvia no ha podido crear la etiqueta y ha devuelto el importe al monedero. Vuelve a crear el envío (puedes elegir otra opción)."
+msgstr "AquiEnvia konnte das Etikett nicht erstellen und hat den Betrag deinem Guthaben gutgeschrieben. Erstelle die Sendung erneut (du kannst eine andere Option wählen)."
+
+msgid "El transportista avisa de una incidencia en el envío %s. Mira el seguimiento."
+msgstr "Der Versanddienstleister meldet ein Problem bei der Sendung %s. Sieh dir die Sendungsverfolgung an."
+
+msgid "AquiEnvia: envío %s cancelado."
+msgstr "AquiEnvia: Sendung %s storniert."
+
+msgid "Envío cancelado. El importe vuelve a tu monedero de AquiEnvia."
+msgstr "Sendung storniert. Der Betrag geht zurück auf dein AquiEnvia-Guthaben."
+
+msgid "AquiEnvia:"
+msgstr "AquiEnvia:"
+
+msgid "Entrega en un punto de recogida con AquiEnvia. El precio es el de AquiEnvia para cada carrito (sin IVA) y el comprador elige el punto en una lista y en un mapa."
+msgstr "Lieferung an eine Abholstelle mit AquiEnvia. Der Preis ist der von AquiEnvia für jeden Warenkorb (ohne MwSt.), und der Käufer wählt die Abholstelle in einer Liste und auf einer Karte."
+
+msgid "Nombre en el pago"
+msgstr "Name im Checkout"
+
+msgid "Impuestos"
+msgstr "Steuerstatus"
+
+msgid "Sujeto a impuestos"
+msgstr "Steuerpflichtig"
+
+msgid "Correos: recogida en oficina o CityPaq"
+msgstr "Correos: Abholung in der Postfiliale oder CityPaq"
+
+msgid "GLS ParcelShop: recogida en tienda"
+msgstr "GLS ParcelShop: Abholung im Paketshop"
+
+msgid "UPS Access Point: recogida en punto"
+msgstr "UPS Access Point: Abholung an der Abholstelle"
+
+msgctxt "Tax status"
+msgid "Ninguno"
+msgstr "Keine"
+
+msgid "Buscando puntos cerca de tu dirección…"
+msgstr "Suche Abholstellen in der Nähe deiner Adresse …"
+
+msgid "Elige dónde quieres recoger tu pedido:"
+msgstr "Wähle, wo du deine Bestellung abholen möchtest:"
+
+msgid "Recogerás tu pedido en:"
+msgstr "Du holst deine Bestellung ab bei:"
+
+msgid "No hay puntos cerca de tu dirección. Elige otro método de envío."
+msgstr "Keine Abholstellen in der Nähe deiner Adresse. Wähle eine andere Versandart."
+
+msgid "Ahora mismo no podemos enseñar los puntos. Inténtalo de nuevo en unos minutos."
+msgstr "Wir können die Abholstellen gerade nicht anzeigen. Versuche es in ein paar Minuten noch einmal."
+
+msgid "Lunes"
+msgstr "Montag"
+
+msgid "Martes"
+msgstr "Dienstag"
+
+msgid "Miércoles"
+msgstr "Mittwoch"
+
+msgid "Jueves"
+msgstr "Donnerstag"
+
+msgid "Viernes"
+msgstr "Freitag"
+
+msgid "Sábado"
+msgstr "Samstag"
+
+msgid "Domingo"
+msgstr "Sonntag"
+
+msgid "Cerrado"
+msgstr "Geschlossen"
+
+msgid "Horario"
+msgstr "Öffnungszeiten"
+
+msgid "Elige el punto donde quieres recoger tu pedido."
+msgstr "Wähle die Abholstelle, an der du deine Bestellung abholen möchtest."
+
+msgid "El pedido va a un punto de entrega pero el comprador no eligió ninguno. Elige uno en el pedido antes de crear el envío."
+msgstr "Die Bestellung geht an eine Abholstelle, aber der Käufer hat keine gewählt. Wähle in der Bestellung eine aus, bevor du die Sendung erstellst."
+
+msgid "Punto de recogida"
+msgstr "Abholstelle"
+
+msgid "Pie de la tienda"
+msgstr "Fußzeile des Shops"
+
+msgid "Pedidos enviados por aquienvia.com"
+msgstr "Bestellungen versendet mit aquienvia.com"
+
+msgid "Pedidos enviados por"
+msgstr "Bestellungen versendet mit"
+
+msgid "Poner «Pedidos enviados por aquienvia.com», en letra pequeña y con el enlace a AquiEnvia, al pie de todas las páginas de la tienda"
+msgstr "„Bestellungen versendet mit aquienvia.com“ klein und mit Link zu AquiEnvia unten auf allen Seiten des Shops anzeigen"

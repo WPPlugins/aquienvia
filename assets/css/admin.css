@@ -1,0 +1,16 @@
+.aquienvia-caja .card-header-title img { vertical-align: middle; margin-right: 4px; }
+.aquienvia-caja .ae-paquete { margin-bottom: 10px; }
+.aquienvia-caja .ae-paquete input, .aquienvia-caja .form-inline input { display: inline-block; width: auto; }
+.aquienvia-caja .ae-ofertas td { vertical-align: middle; }
+.aquienvia-caja .ae-sugerida { background: #f0f8ee; }
+.aquienvia-caja .ae-punto { margin: 10px 0; padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+.aquienvia-caja .ae-un-punto { display: block; font-weight: normal; margin: 4px 0; }
+.aquienvia-caja .ae-botones .btn { margin: 0 4px 4px 0; }
+.aquienvia-caja .ae-envio th { width: 30%; }
+.aquienvia-caja .ae-ofertas td.text-right { white-space: nowrap; }
+.aquienvia-caja .ae-prueba, .aquienvia-wrap .ae-prueba { background: #f0b849; color: #1d2327; border-radius: 3px; padding: 1px 6px; font-size: 11px; }
+.aquienvia-caja .ae-regla { background: #00a32a; color: #fff; border-radius: 3px; padding: 1px 6px; font-size: 11px; }
+.aquienvia-caja .ae-envio th { text-align: left; }
+.aquienvia-wrap .ae-ok { color: #00a32a; }
+.aquienvia-wrap .ae-mal, .aquienvia-caja .ae-mal { color: #b32d2e; }
+.aquienvia-wrap .ae-cron { background: #f6f7f7; padding: 8px; white-space: pre-wrap; word-break: break-all; }
